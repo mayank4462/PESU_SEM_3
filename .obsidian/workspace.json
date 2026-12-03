@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CN/U4/4.md",
+                "file": "CN/U4/11.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "4"
+              "title": "11"
             }
           },
           {
@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DSA/Unit 3/Unit_3_DSA_Obsidian_Vault/Unit_3_DSA_Obsidian_Vault/01 - Callbacks and Flexible Heaps/Individual Code Notes/09 - Running Median.md",
+                "file": "CN/U4/6.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "09 - Running Median"
+              "title": "6"
             }
           }
         ]
@@ -213,17 +213,25 @@
   },
   "active": "1222019b03cca81f",
   "lastOpenFiles": [
-    "CN/U4/CN ESA PYQS - 2022 Batch Papers (1).pdf",
-    "CN/U4/Unconfirmed 601407.crdownload",
-    "CN/U4/CN ESA PYQS - 2022 Batch Papers.pdf",
-    "CN/U4/Unconfirmed 408965.crdownload",
-    "CN/U4/3.md",
-    "CN/U4/2.md",
-    "CN/U4/11.md",
     "CN/U4/10.md",
     "CN/U4/9.md",
     "CN/U4/8.md",
+    "CN/U4/6.md",
+    "CN/U4/CN ESA PYQS - 2022 Batch Papers.pdf",
+    "CN/U3/1.md",
+    "CN/U4/11.md",
+    "CN/U4/7.md",
+    "CN/U4/5.md",
+    "CN/U3/9.md",
+    "CN/U3/8.md",
+    "CN/U3/2.md",
     "DSA/Unit 3/Unit_3_DSA_Obsidian_Vault/Unit_3_DSA_Obsidian_Vault/01 - Callbacks and Flexible Heaps/Individual Code Notes/09 - Running Median.md",
+    "CN/U4/4.md",
+    "CN/U4/CN ESA PYQS - 2022 Batch Papers (1).pdf",
+    "CN/U4/Unconfirmed 601407.crdownload",
+    "CN/U4/Unconfirmed 408965.crdownload",
+    "CN/U4/3.md",
+    "CN/U4/2.md",
     "DSA/Unit 3/Unit_3_DSA_Obsidian_Vault/Unit_3_DSA_Obsidian_Vault/01 - Callbacks and Flexible Heaps/Individual Code Notes/08 - Flexible Heap Peek and Build.md",
     "DSA/Unit 3/Unit_3_DSA_Obsidian_Vault/Unit_3_DSA_Obsidian_Vault/01 - Callbacks and Flexible Heaps/Individual Code Notes/07 - Flexible Heap Deletion.md",
     "DSA/Unit 3/Unit_3_DSA_Obsidian_Vault/Unit_3_DSA_Obsidian_Vault/01 - Callbacks and Flexible Heaps/Individual Code Notes/06 - Flexible Heap Insertion.md",
@@ -234,20 +242,11 @@
     "DSA/Unit 3/Unit_3_DSA_Obsidian_Vault/Unit_3_DSA_Obsidian_Vault/01 - Callbacks and Flexible Heaps/Individual Code Notes/01 - Map Function.md",
     "DSA/DSA Class Guide.md",
     "DSA/Unit 3/Unit_3_DSA_Obsidian_Vault/Unit_3_DSA_Obsidian_Vault/07 - Revision and Audit/Previous Topic Index - Reference.md",
-    "DSA/Unit 3/Unit_3_DSA_Obsidian_Vault/Unit_3_DSA_Obsidian_Vault/07 - Revision and Audit/Code Audit and Quick Comparison.md",
     "DSA/Unit 3/Unit_3_DSA_Obsidian_Vault/Unit_3_DSA_Obsidian_Vault/07 - Revision and Audit",
     "DSA/Unit 3/Unit_3_DSA_Obsidian_Vault/Unit_3_DSA_Obsidian_Vault/06 - Threaded BST/Original Source Files/tree.h",
     "DSA/Unit 3/Unit_3_DSA_Obsidian_Vault/Unit_3_DSA_Obsidian_Vault/06 - Threaded BST/Original Source Files/tree.c",
-    "DSA/Unit 3/Unit_3_DSA_Obsidian_Vault/Unit_3_DSA_Obsidian_Vault/06 - Threaded BST/Original Source Files/README - Source Files.md",
     "DSA/Unit 3/Unit_3_DSA_Obsidian_Vault/Unit_3_DSA_Obsidian_Vault/06 - Threaded BST/Original Source Files/client.c",
-    "DSA/Unit 3/Unit_3_DSA_Obsidian_Vault/Unit_3_DSA_Obsidian_Vault/06 - Threaded BST/Individual Code Notes/04 - Threaded BST Client.md",
-    "DSA/Unit 3/Unit_3_DSA_Obsidian_Vault/Unit_3_DSA_Obsidian_Vault/06 - Threaded BST/Individual Code Notes/02 - Inorder Traversal Without Stack.md",
-    "DSA/Unit 3/Unit_3_DSA_Obsidian_Vault/Unit_3_DSA_Obsidian_Vault/06 - Threaded BST/Individual Code Notes/03 - Deallocate Threaded BST.md",
-    "DSA/Unit 3/Unit_3_DSA_Obsidian_Vault/Unit_3_DSA_Obsidian_Vault/06 - Threaded BST/Individual Code Notes/01 - Threaded BST Insertion.md",
-    "DSA/Unit 3/Unit_3_DSA_Obsidian_Vault/Unit_3_DSA_Obsidian_Vault/06 - Threaded BST/README - Topic Index.md",
     "DSA/Unit 3/Unit_3_DSA_Obsidian_Vault/Unit_3_DSA_Obsidian_Vault/06 - Threaded BST/Original Source Files",
-    "DSA/Unit 3/Unit_3_DSA_Obsidian_Vault/Unit_3_DSA_Obsidian_Vault/06 - Threaded BST/Individual Code Notes",
-    "DSA/Unit 3/Unit_3_DSA_Obsidian_Vault/Unit_3_DSA_Obsidian_Vault/06 - Threaded BST/00 - Complete Walkthrough.md",
-    "DSA/Unit 3/Unit_3_DSA_Obsidian_Vault/Unit_3_DSA_Obsidian_Vault/06 - Threaded BST"
+    "DSA/Unit 3/Unit_3_DSA_Obsidian_Vault/Unit_3_DSA_Obsidian_Vault/06 - Threaded BST/Individual Code Notes"
   ]
 }
